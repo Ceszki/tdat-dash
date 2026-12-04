@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03 16:02 ET",
+  "generated_at": "2026-12-03 20:14 ET",
   "broker_mode": "Alpaca PAPER",
-  "equity": 100436.48,
+  "equity": 100433.89,
   "equity_unavailable": false,
   "equity_curve": [
     {
@@ -90,12 +90,13 @@
     }
   ],
   "decisions": {
-    "considered": 7,
+    "considered": 15,
     "traded": 0,
-    "dropped": 7,
+    "dropped": 15,
     "lines": [
-      "\u2715 4\u00d7 unresolved company",
-      "\u2715 3\u00d7 duplicate"
+      "\u2715 7\u00d7 unresolved company",
+      "\u2715 5\u00d7 duplicate",
+      "\u2715 3\u00d7 below threshold"
     ]
   },
   "alerts": [
@@ -116,8 +117,8 @@
       "ticker": "BA",
       "qty": 18,
       "entry": 162.59,
-      "current": 173.5,
-      "unrealized_pct": 6.710000000000001
+      "current": 173.3195,
+      "unrealized_pct": 6.598999999999999
     },
     {
       "ticker": "LMT",
@@ -144,8 +145,8 @@
       "ticker": "XAR",
       "qty": 12,
       "entry": 232.05,
-      "current": 235.235,
-      "unrealized_pct": 1.373
+      "current": 235.29,
+      "unrealized_pct": 1.396
     }
   ],
   "positions_unavailable": false,
@@ -237,5 +238,5 @@
       "created_at": "2026-11-25 19:16:39"
     }
   ],
-  "generated_ts": 1796331739.29623
+  "generated_ts": 1796346895.815709
 }
