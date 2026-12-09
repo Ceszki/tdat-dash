@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09 11:00 ET",
+  "generated_at": "2026-12-09 12:00 ET",
   "broker_mode": "Alpaca PAPER",
-  "equity": 100403.33,
+  "equity": 100354.94,
   "equity_unavailable": false,
   "equity_curve": [
     {
@@ -108,22 +108,22 @@
       "ticker": "AMTM",
       "qty": 120,
       "entry": 24.88,
-      "current": 24.79,
-      "unrealized_pct": -0.362
+      "current": 24.6,
+      "unrealized_pct": -1.125
     },
     {
       "ticker": "LMT",
       "qty": 4,
       "entry": 606.65,
-      "current": 621.71,
-      "unrealized_pct": 2.4819999999999998
+      "current": 619.96,
+      "unrealized_pct": 2.194
     },
     {
       "ticker": "XAR",
       "qty": 13,
       "entry": 226.136923,
-      "current": 234.8952,
-      "unrealized_pct": 3.873
+      "current": 233.465,
+      "unrealized_pct": 3.241
     }
   ],
   "positions_unavailable": false,
@@ -215,5 +215,5 @@
       "created_at": "2026-11-25 19:16:39"
     }
   ],
-  "generated_ts": 1796832037.883861
+  "generated_ts": 1796835636.450913
 }
