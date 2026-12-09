@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08 14:00 ET",
+  "generated_at": "2026-12-08 20:51 ET",
   "broker_mode": "Alpaca PAPER",
-  "equity": 100345.0,
+  "equity": 100340.2,
   "equity_unavailable": false,
   "equity_curve": [
     {
@@ -86,14 +86,14 @@
     }
   ],
   "decisions": {
-    "considered": 14,
+    "considered": 20,
     "traded": 1,
-    "dropped": 13,
+    "dropped": 19,
     "lines": [
       "\u2705 XAR \u2014 Saab Inc. \u2014 $291,653,946",
-      "\u2715 8\u00d7 unresolved company",
-      "\u2715 4\u00d7 duplicate",
-      "\u2715 1\u00d7 below threshold"
+      "\u2715 10\u00d7 unresolved company",
+      "\u2715 7\u00d7 duplicate",
+      "\u2715 2\u00d7 below threshold"
     ]
   },
   "alerts": [
@@ -107,22 +107,22 @@
       "ticker": "AMTM",
       "qty": 120,
       "entry": 24.88,
-      "current": 25.14,
-      "unrealized_pct": 1.045
+      "current": 24.87,
+      "unrealized_pct": -0.04
     },
     {
       "ticker": "LMT",
       "qty": 4,
       "entry": 606.65,
-      "current": 620.14,
-      "unrealized_pct": 2.2239999999999998
+      "current": 623.01,
+      "unrealized_pct": 2.697
     },
     {
       "ticker": "XAR",
       "qty": 13,
       "entry": 226.136923,
-      "current": 227.66,
-      "unrealized_pct": 0.674
+      "current": 228.9,
+      "unrealized_pct": 1.222
     }
   ],
   "positions_unavailable": false,
@@ -214,5 +214,5 @@
       "created_at": "2026-11-25 19:16:39"
     }
   ],
-  "generated_ts": 1796756434.460188
+  "generated_ts": 1796781079.686657
 }
