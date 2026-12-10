@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10 17:00 ET",
+  "generated_at": "2026-12-10 18:00 ET",
   "broker_mode": "Alpaca PAPER",
-  "equity": 100335.46,
+  "equity": 100330.1,
   "equity_unavailable": false,
   "equity_curve": [
     {
@@ -113,8 +113,8 @@
       "ticker": "LMT",
       "qty": 4,
       "entry": 606.65,
-      "current": 618.35,
-      "unrealized_pct": 1.9290000000000003
+      "current": 617.01,
+      "unrealized_pct": 1.7080000000000002
     },
     {
       "ticker": "XAR",
@@ -213,5 +213,5 @@
       "created_at": "2026-11-25 19:16:39"
     }
   ],
-  "generated_ts": 1796940028.654065
+  "generated_ts": 1796943632.994161
 }
