@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10 01:15 ET",
+  "generated_at": "2026-12-10 04:44 ET",
   "broker_mode": "Alpaca PAPER",
   "equity": 100386.68,
   "equity_unavailable": false,
@@ -87,6 +87,10 @@
     {
       "ts": 1796778000,
       "equity": 100340.19
+    },
+    {
+      "ts": 1796864400,
+      "equity": 100386.68
     }
   ],
   "decisions": {
@@ -213,5 +217,5 @@
       "created_at": "2026-11-25 19:16:39"
     }
   ],
-  "generated_ts": 1796883333.017437
+  "generated_ts": 1796895893.020114
 }
